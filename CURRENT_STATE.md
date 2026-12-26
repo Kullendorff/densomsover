@@ -1,5 +1,15 @@
 # CURRENT STATE: Gravens Arv Kampanjwiki
 
+## Datum: 2026-11-01
+
+**KAMPANJLÄGE (SL-beslut 2026-10-31). Gäller före allt äldre nedan:**
+- **Thrakka, Umnatak och Ulzak är KVAR I SKUGGLANDET.** Thrakka vaktar kniven med Umnatak (själ) och ringen. Umnataks kropp, med Ulzak i, är också där. När de kommer tillbaka är okänt. SL använder dem som sällsynta inhopp (SLP), inte som rollpersoner.
+- **Orsak:** Yelgothas första offer var Säkerheten (vetskapen om återkomst).
+- **Spelare:** Andreas spelar Zentri. Christofer spelar Xian-Li (Sung-munk, han, dold pneumotropist) som väntar i Grensfortet.
+- **Gruppen i Grensfortet** (juli/augusti): Gordon, Kazrik, Zentri, Corvus + Xian-Li.
+- **Ringen finns inte i Mundana.** Urkhath vet det.
+- Bok 2-planering: inspirationssida från Claude/Grok/Antigravity (bk-trådar eon-bok2-*).
+
 ## Datum: 2026-09-06
 
 ## Status: DESIGNMIGRERING PÅBÖRJAD — ETAPP 0 KLAR (delad CSS-grund + pilotkonvertering)
@@ -301,11 +311,11 @@ i etapper, med genererade sidor via `bygg/` istället för handredigering.
 |----------|--------|
 | **Gordon** | Oskadad, sjöng och bröt kristallen |
 | **Kazrik** | Oskadad, dokumenterade allt |
-| **Thrakka** | Spräckt skalle (kan läkas), VAKTAR KNIVEN med ringen |
+| **Thrakka** | Spräckt skalle. KVAR I SKUGGLANDET, vaktar kniven med ringen (SLP) |
 | **Zentri** | ✅ FRI! Andreas spelar honom igen |
 | **Arcadius** | Tom efter trådbrottet, hålet i bröstet kvarstår |
-| **Umnatak** | PERMANENT fängslad i meteoritjärnskniven (Christofer) |
-| **Ulzak** | PERMANENT i Umnataks kropp (Christofer) |
+| **Umnatak** | I kniven, KVAR I SKUGGLANDET (SLP) |
+| **Ulzak** | I Umnataks kropp, KVAR I SKUGGLANDET (SLP) |
 
 ### Zentris Status
 - **Status:** FRI från Skugglandet, återförenad kropp + själ
@@ -325,7 +335,7 @@ i etapper, med genererade sidor via `bygg/` istället för handredigering.
 
 ### Viktiga NPCs i Grensfortet
 - **Arcadius:** Med gruppen, levande men tom
-- **Xian-Li:** Sung-diplomat, finns i fortet
+- **Xian-Li:** Sung-munk, finns i fortet. Christofers nya rollperson (Bok 2)
 
 ---
 

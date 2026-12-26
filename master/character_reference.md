@@ -6,15 +6,16 @@
 
 ## SPELARKARAKTÄRER
 
-| Namn | Alias | Kön | Pronomen | Ras | Roll/Yrke | Spelare | Status (Bok 1 Avslutad) |
-|------|-------|-----|----------|-----|-----------|---------|--------|
-| **Gordon Nahrzezia** | - | M | han/honom/hans | Cirefalier (människa) | Legosoldat, ledare | Calle | Aktiv, Grensfortet |
-| **Thrakka "Järnhanden"** | - | **K** | **hon/henne/hennes** | **Tirak** | f.d. Gladiator/Livvakt | Andreas | Aktiv, vaktar kniven med ringen |
-| **Umnatak** | - | M | han/honom/hans | Auser | Spejare/Schaman | Christofer | PERMANENT fängslad i kniven, ankare för ringen |
-| **Ulzak** | - | M | han/honom/hans | Tirak | Schaman | Christofer | PERMANENT i Umnataks kropp |
-| **Kazrik klan Ghor** | "Den resande" | M | han/honom/hans | Dvärg | Författare | Jonas | Aktiv, Grensfortet |
-| **Corvus Askhar** | **Arcadius** | M | han/honom/hans | Människa | f.d. Kommendör, **TEMPELRIDDARE** | Daniel | Aktiv, tom efter trådbrottet |
-| **Zentri Bredarsson** | - | M | han/honom/hans | Asharier | Köpmansson/Krigarmagiker | Andreas | **FRI!** Grensfortet, försvagad |
+| Namn                     | Alias         | Kön   | Pronomen             | Ras                   | Roll/Yrke                         | Spelare    | Status (Bok 1 Avslutad)                        |
+| ------------------------ | ------------- | ----- | -------------------- | --------------------- | --------------------------------- | ---------- | ---------------------------------------------- |
+| **Gordon Nahrzezia**     | -             | M     | han/honom/hans       | Cirefalier (människa) | Legosoldat, ledare                | Calle      | Aktiv, Grensfortet                             |
+| **Thrakka "Järnhanden"** | -             | **K** | **hon/henne/hennes** | **Tirak**             | f.d. Gladiator/Livvakt            | SLP (förut Andreas) | KVAR I SKUGGLANDET, vaktar kniven med ringen (sedan Bok 1) |
+| **Umnatak**              | -             | M     | han/honom/hans       | Auser                 | Spejare/Schaman                   | SLP (förut Christofer) | I kniven, ankare för ringen. KVAR I SKUGGLANDET |
+| **Ulzak**                | -             | M     | han/honom/hans       | Tirak                 | Schaman                           | SLP        | I Umnataks kropp. KVAR I SKUGGLANDET           |
+| **Kazrik klan Ghor**     | "Den resande" | M     | han/honom/hans       | Dvärg                 | Författare                        | Jonas      | Aktiv, Grensfortet                             |
+| **Corvus Askhår**        | **Arcadius**  | M     | han/honom/hans       | Människa              | f.d. Kommendör, **TEMPELRIDDARE** | Daniel     | Aktiv, tom efter trådbrottet                   |
+| **Zentri Bredarsson**    | -             | M     | han/honom/hans       | Asharier              | Köpmansson/Krigarmagiker          | Andreas    | **FRI!** Grensfortet, försvagad                |
+| **Xian-Li**              | -             | M     | han/honom/hans       | Sung (människa)       | Sung-munk, dold pneumotropist     | Christofer | Ny rollperson Bok 2, Grensfortet               |
 
 ---
 
@@ -24,13 +25,20 @@
 
 | Huvudnamn | Alias/Alternativt namn | Relation |
 |-----------|------------------------|----------|
-| **Corvus Askhar** | Arcadius | SAMMA PERSON - "Corvus" är födelsenamnet. "Arcadius" fick han av Arvorns Hammare. Spelaren valde i Skugglandet (Kap 10) att gå tillbaka till **Corvus** - Arcadius-identiteten dog med skulden. |
+| **Corvus Askhår** | Arcadius | SAMMA PERSON - "Corvus" är födelsenamnet. "Arcadius" fick han av Arvorns Hammare. Spelaren valde i Skugglandet (Kap 10) att gå tillbaka till **Corvus** - Arcadius-identiteten dog med skulden. |
 | **Prins Yelgotha** | Älvakungen, Själabäraren | SAMMA PERSON - "Älvakungen" är coloniskt namn för "Själabärare" |
+
+**UPPDATERING 2026-11-01 (SL-beslut 2026-10-31, gäller före äldre rader):**
+- **Thrakka, Umnatak och Ulzak är KVAR I SKUGGLANDET.** Thrakka vaktar kniven med Umnatak (själ) och ringen. Umnataks kropp, med Ulzak i, är också där. När de kommer tillbaka är okänt. SL använder dem som sällsynta inhopp (SLP), inte som rollpersoner.
+- **Orsak:** Yelgothas första offer var Säkerheten (vetskapen om återkomst).
+- **Spelare:** Andreas spelar Zentri. Christofer spelar Xian-Li (Sung-munk, han, dold pneumotropist) som väntar i Grensfortet.
+- **Gruppen i Grensfortet** (juli/augusti): Gordon, Kazrik, Zentri, Corvus + Xian-Li.
+- **Ringen finns inte i Mundana.** Urkhath vet det.
 
 **VIKTIGT: Umnatak & Ulzak (PERMANENT FÖRÄNDRING Kapitel 10):**
 - **Umnatak:** PERMANENT fängslad i meteoritjärnskniven (ankare för Urkhaths ring)
 - **Ulzak:** PERMANENT i Umnataks kropp
-- **Christofer spelar BÅDA:** "kniv-Umnatak" OCH "Ulzak i kroppen"
+- **Roll/status (SL-beslut 2026-10-31):** Båda är kvar i Skugglandet som SLP (sällsynta inhopp). Christofer spelar Xian-Li i Bok 2.
 
 **När du skriver:**
 - Corvus/Arcadius: Före Kap 10 = "Arcadius" (alias). Från Kap 10 = "Corvus" (spelaren valde att droppa aliaset efter trådbrottet)
@@ -44,10 +52,10 @@
 ### Thrakka
 - **KÖN:** KVINNA (hon/henne/hennes)
 - **SKADA FRÅN TITANEN:** Spräckt skalle (ALDRIG "brutna revben"!)
-- **STATUS:** Aktiv, VAKTAR meteoritjärnskniven med Urkhaths ring
+- **STATUS:** SLP (förut Andreas), KVAR I SKUGGLANDET, VAKTAR meteoritjärnskniven med Urkhaths ring
 - **RELATION TILL KNIVEN:** Umnatak fängslad i kniven (ankare), Ulzak i Umnataks kropp (PERMANENT)
 - **OFFER TILL YELGOTHA:** Traumatiska minnen (gladiatoråren, slaveriet)
-- **PLATS:** Grensfortet (Bok 1 avslutad)
+- **PLATS:** Skugglandet (kvar sedan Bok 1; ringen finns inte i Mundana)
 
 ### Corvus (f.d. Arcadius)
 - **NAMNHISTORIK:** Född som Corvus → kidnappades av Arvorns Hammare → fick namnet "Arcadius" → tillbaka till födelsenamnet "Corvus" efter trådbrottet i Kap 10
@@ -63,14 +71,15 @@
 - **STATUS:** PERMANENT fängslad i meteoritjärnskniven
 - **ROLL:** Ankare för Urkhaths ring (offrade sig för att befria Zentri)
 - **OFFER TILL YELGOTHA:** Säkerhet/trygghet
-- **SPELAS AV:** Christofer (som "kniv-Umnatak")
+- **SPELAS AV:** SLP (förut Christofer; sällsynta inhopp)
 - **KROPP:** Kontrolleras av Ulzak
+- **PLATS:** Skugglandet (i kniven hos Thrakka)
 
 ### Ulzak
 - **STATUS:** PERMANENT i Umnataks kropp (befriad från kniven)
 - **BAKGRUND:** Var fängslad i kniven i generationer
-- **SPELAS AV:** Christofer (som "Ulzak i kroppen")
-- **PLATS:** Grensfortet
+- **SPELAS AV:** SLP (sällsynta inhopp)
+- **PLATS:** Skugglandet (i Umnataks kropp)
 
 ### Gordon
 - **ROLL:** Gruppens ledare, taktisk koordinator
@@ -88,7 +97,13 @@
 - **SPELAS AV:** Andreas (tillbaka!)
 - **RELATION TILL RINGEN:** Tidigare bärare, ringen nu bunden till kniven (Umnatak är ankaret)
 - **TILLSTÅND:** Försvagad efter månaders separation men levande
-- **PLATS:** Grensfortet, högsommar
+- **PLATS:** Grensfortet, juli/augusti
+
+### Xian-Li
+- **KÖN:** M (han/honom/hans)
+- **ROLL:** Sung-munk, dold pneumotropist
+- **SPELAS AV:** Christofer (ny rollperson Bok 2)
+- **PLATS:** Grensfortet, juli/augusti
 
 ---
 
@@ -106,7 +121,7 @@
 **PERMANENT FÖRÄNDRING:**
 - Umnatak kan ALDRIG lämna kniven
 - Ulzak kan ALDRIG lämna Umnataks kropp
-- Christofer spelar nu BÅDA
+- Båda är kvar i Skugglandet som SLP (Christofer spelar Xian-Li i Bok 2)
 
 **VANLIGT FEL:** Skriva "brutna revben" för Thrakka → ALLTID KORRIGERA till "spräckt skalle"
 
@@ -139,7 +154,7 @@
 | Lady Soffia | K | hon/henne | Vitterdals hov |
 | Laila bint-Asad | K | hon/henne | Slavhandlare, Jen |
 | Urkhath | M | han/honom | Demon, huvudantagonist, tillfälligt neutraliserad |
-| Ulzak | M | han/honom | Tirakshaman, PERMANENT i Umnataks kropp |
+| Ulzak | M | han/honom | Tirakshaman, PERMANENT i Umnataks kropp, kvar i Skugglandet |
 
 **LÄGG TILL NPCs HÄR NÄR DE INTRODUCERAS!**
 
@@ -157,7 +172,7 @@
 - [ ] Umnatak = PERMANENT i kniven (ankare för ringen)
 - [ ] Ulzak = PERMANENT i Umnataks kropp
 - [ ] Zentri = FRI från Skugglandet (Bok 1 avslutad)
-- [ ] Christofer spelar BÅDA Umnatak (kniv) OCH Ulzak (kropp)
+- [ ] Thrakka, kniv-Umnatak, Ulzak och ringen är kvar i Skugglandet (SLP); Christofer spelar Xian-Li
 - [ ] Alla nya NPCs har kön dokumenterat
 - [ ] Sök efter vanliga fel (brutna revben, Thrakka + han/honom, Corvus + magi)
 

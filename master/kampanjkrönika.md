@@ -287,7 +287,7 @@ Efter striden visade Serafina sitt sanna ansikte:
 
 **Beordringar:**
 - Tre månaders **permission med lön** (för att hålla dem borta från truppen)
-- Möte satt till **Jarla** (stad i norra Vitterdal) efter denna tid
+- Möte satt till **Jarla** (fristad i norra Asharien, vid gränsen mot Cermira) efter denna tid
 - Absolut tystnad om föremålen och vad som hänt
 
 **Serafinas kalkyl:**
@@ -1614,7 +1614,7 @@ ANDRA SIDAN (Pråmarna väntar)
 
 #### [Striden vid bryggan - saknar detaljer i källa]
 
-Konfrontation skedde. Gruppen kom över.
+Konfrontation skedde. Kommendör Aldrich Järnkors föll i striden. Gruppen kom över.
 
 ### Fördelning på Pråmarna
 
@@ -1960,7 +1960,7 @@ Den talande snökatten, Kuberons härold, uppenbarade sig - tre meter från nos 
 - "Älvakungen" rör på sig i sömnen (Vitfläck använde det coloniska namnet för Prins Yelgotha)
 - Om Zentri: *"Han gick österut med demonen i hasorna. Såg honom gråta silverfärger."*
 
-**Hans pris:** **[BEHÖVER BEKRÄFTELSE: Vad betalade gruppen?]**
+**Hans pris:** Kazrik lovade att översätta alla stenar med runor de hittade.
 
 **Hans varning:** *"Ni kommer dö, vet ni. Inte idag, inte av mig, men snart."*
 
@@ -2860,15 +2860,12 @@ Som alltid.
 
 #### Flykt Genom Portalen
 
-Gruppen samlade sig:
+Gruppen delades vid flykten (SL-beslut 2026-10-31 — Yelgothas första offer var Säkerheten, vetskapen om återkomst):
 
-- **Zentri** - tillbaka i sin kropp, försvagad men levande
-- **Umnatak** - i kniven med ringen bunden till honom
-- **Ulzak** - permanent i Umnataks kropp
-- **Thrakka** - bär kniven vid bältet
-- **Gordon, Kazrik, Arcadius** - redo att fly
+- **Genom portalen mot Mundana:** **Gordon, Kazrik, Corvus (f.d. Arcadius)** och **Zentri** (tillbaka i sin kropp, försvagad men levande)
+- **Kvar i Skugglandet (SLP, återkomst okänd):** **Thrakka** (bär kniven vid bältet), **Umnatak** (permanent i kniven, ankare för Urkhaths ring) och **Ulzak** (permanent i Umnataks kropp)
 
-De sprang tillbaka genom den blå portalen.
+Gordon, Kazrik, Corvus och Zentri sprang tillbaka genom den blå portalen.
 
 Tillbaka till den coloniska korridoren.
 
@@ -2902,15 +2899,16 @@ Tiden hade gått annorlunda i Skugglandet.
 
 Vad som kändes som dagar - var **månader** i Mundana.
 
-**Det är nu högsommar.**
+**Det är nu högsommar (juli/augusti).**
 
-Gruppen står vid Grensfortet.
+Gordon, Kazrik, Corvus och Zentri står vid Grensfortet. Ringen finns inte i Mundana.
 
 Bok 1 är avslutad.
 
 ### Gruppens Status Vid Bokavslutet
 
-**Plats:** Grensfortet, Cermira (högsommar)
+**Plats (aktiva PC):** Grensfortet, Cermira (juli/augusti)
+**Plats (kvar i Skugglandet, SLP):** Skugglandet — återkomst okänd (SL-beslut 2026-10-31)
 
 **Gordon Nahrzezia:**
 - Oskadad
@@ -2918,25 +2916,23 @@ Bok 1 är avslutad.
 - Leder fortfarande
 - **Offer till Yelgotha:** Generositet borta
 
-**Thrakka "Järnhanden":**
+**Thrakka "Järnhanden" (KVAR I SKUGGLANDET — SLP):**
 - **Spräckt skalle** från titanstriden (kan läkas med tid)
 - Bär Umnataks meteoritjärnskniv med Urkhaths ring bunden till den
-- Vaktar kniven/ringen i sin egen kropp
+- Vaktar kniven/ringen i sin egen kropp i Skugglandet
 - **Offer till Yelgotha:** Traumatiska minnen borta
 
-**Umnatak (i kniven - PERMANENT):**
-- Fängslad i meteoritjärnskniven
-- Nu även **ankare för Urkhaths ring**
+**Umnatak (i kniven - PERMANENT, KVAR I SKUGGLANDET — SLP):**
+- Fängslad i meteoritjärnskniven i Skugglandet
+- Nu även **ankare för Urkhaths ring** (ringen finns inte i Mundana)
 - Kan tala när någon rör kniven (begränsat)
 - Ser andeplanet konstant
 - **Offer till Yelgotha:** Säkerhet/trygghet borta
-- **Christofer spelar:** "Kniv-Umnatak"
 
-**Ulzak (i Umnataks kropp - PERMANENT):**
+**Ulzak (i Umnataks kropp - PERMANENT, KVAR I SKUGGLANDET — SLP):**
 - Befriad från kniven
-- Permanent gäst i Umnataks kropp
+- Permanent gäst i Umnataks kropp i Skugglandet
 - Kan aldrig lämna kroppen
-- **Christofer spelar:** "Ulzak i kroppen"
 
 **Kazrik klan Ghor:**
 - Oskadad
@@ -2959,12 +2955,12 @@ Bok 1 är avslutad.
 
 **Viktiga NPCs:**
 - **Lord VinterGlöd:** Fri från eden, stannade i Skugglandet
-- **Urkhath:** Tillfälligt neutraliserad, vet att ringen flyttats, KOMMER TILLBAKA
+- **Urkhath:** Tillfälligt neutraliserad, vet att ringen flyttats och inte finns i Mundana, KOMMER TILLBAKA
 - **Gråtonen:** Bar Zentris själ till kroppen, försvann efteråt
 
-**Nya NPCs i Grensfortet:**
-- **Corvus** (f.d. Arcadius) - Med gruppen, levande men tom efter trådbrottet
-- **Xian-Li** - Sung-diplomat, finns i Grensfortet
+**I Grensfortet inför Bok 2:**
+- **Corvus Askhår** (f.d. Arcadius) - Med gruppen, levande men tom efter trådbrottet
+- **Xian-Li** - Sung-munk (dold pneumotropist), väntar i Grensfortet — **Christofers nya rollperson i Bok 2** (SL-beslut 2026-10-31)
 
 ### Kapitel 10 - AVSLUTAT
 
@@ -2972,9 +2968,10 @@ Bok 1 är avslutad.
 - Zentri räddad från Skugglandet
 - Umnatak permanent i kniven som nytt ankare för ringen
 - Ulzak permanent i Umnataks kropp
+- Thrakka, kniv-Umnatak (med ringen) och Ulzak kvar i Skugglandet som SLP (SL-beslut 2026-10-31; ringen finns inte i Mundana)
 - VinterGlöds ed bruten
 - Urkhath tillfälligt neutraliserad
-- Gruppen tillbaka i Mundana (Grensfortet, högsommar)
+- Gordon, Kazrik, Zentri och Corvus tillbaka i Mundana (Grensfortet, juli/augusti), där Xian-Li väntar
 - Flera månaders tidsförskjutning
 
 **Nästa mål:**
@@ -2988,14 +2985,17 @@ Bok 1 är avslutad.
 
 ## Appendix A: Viktiga NPCs efter Status
 
-### Aktiva Spelarkaraktärer
+### Aktiva Spelarkaraktärer (Grensfortet, Bok 2)
 - **Gordon Nahrzezia** - Cirefalier, Legosoldat, Kapten av Vitterdals Hederskompani
 - **Kazrik klan Ghor** - Dvärg, "Den resande", författare till "Kazriks resor"
-- **Thrakka "Järnhanden"** - Tirak, f.d. Gladiator/Livvakt, vaktar kniven med Urkhaths ring (anslöt Kapitel 5)
 - **Corvus Askhår** (f.d. Arcadius) - Människa, f.d. Kommendör Arvorns Hammare, tog tillbaka Corvus-namnet efter trådbrottet (anslöt Kapitel 7)
 - **Zentri Bredarsson** - Asharier, Krigarmagiker, FRI från Skugglandet (Kapitel 10), Andreas spelar honom igen
-- **Umnatak (fängslad i kniv)** - Auser, Schaman, PERMANENT fängslad i meteoritjärnskniv, ankare för Urkhaths ring (Kapitel 10)
-- **Ulzak (i Umnataks kropp)** - Tirakshaman, PERMANENT i Umnataks kropp (Kapitel 10)
+- **Xian-Li** - Sung-munk (dold pneumotropist), väntar i Grensfortet, Christofers nya rollperson i Bok 2 (SL-beslut 2026-10-31)
+
+### Kvar i Skugglandet (SLP — SL-beslut 2026-10-31)
+- **Thrakka "Järnhanden"** - Tirak, f.d. Gladiator/Livvakt, vaktar kniven med Urkhaths ring i Skugglandet (anslöt Kapitel 5)
+- **Umnatak (fängslad i kniv)** - Auser, Schaman, PERMANENT fängslad i meteoritjärnskniv, ankare för Urkhaths ring, kvar i Skugglandet (Kapitel 10)
+- **Ulzak (i Umnataks kropp)** - Tirakshaman, PERMANENT i Umnataks kropp, kvar i Skugglandet (Kapitel 10)
 
 ### Försvunna
 - **Tafrandir** - Kiryaalv (försvann Kapitel 2, orsak okänd)
@@ -3008,7 +3008,6 @@ Bok 1 är avslutad.
 
 ### Fiender
 - **Demonen Urkhath** - Huvudantagonist, tillfälligt neutraliserad, ringen nu bunden till kniven, KOMMER TILLBAKA
-- **Kommendör Aldrich Järnkors** - Arvorns Hammare, jagar Corvus och gruppen
 - **Lady Isadora & Syster Moira** - Systrarna (Zorian-orden), jagar demonringen (nu i kniven)
 - **Halrik Kord** - Ex-kapten, desertörledare (flydde efter Vargnäset)
 
@@ -3020,6 +3019,7 @@ Bok 1 är avslutad.
 - **Gråtonen** - Själsfärja, bar Zentris själ till kroppen (Kapitel 10)
 
 ### Döda
+- **Kommendör Aldrich Järnkors** - Arvorns Hammare, föll i strid vid Raunflodens strand
 - **Talarra av Vitterdal** - Hagges äldre bror, död av sjukdom
 - **Sankt Astrid** - 12 år, korsfäst av Corvus, martyr
 - **Timron** - Migors lärling, dödad av Ibran/Tamron
@@ -3076,4 +3076,4 @@ Bok 1 är avslutad.
 *Skapad från källdokument: kampanj_tidslinje.md, KAMPANJEN.txt, kampanjen-bakgrund.md, Ze campaign.md, start.md, Thuzan Rim.md, Stålsvärds_Kavallerister.md*
 
 *Krönikör: Claude (eon-chronicler)*
-*Senast uppdaterad: 2026-02-03 (Bok 1 avslutad - Zentri räddad)*
+*Senast uppdaterad: 2026-12-26 (SL-beslut 2026-10-31 inlagt i kap 10 och Appendix A; återkomst juli/augusti)*
