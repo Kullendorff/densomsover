@@ -2821,7 +2821,7 @@ Till något **annat**.
 1. **Umnataks själ** - redan i kniven - blev det nya **ankaret** för ringen
 2. **Ringen bands till kniven** istället för till Zentri
 3. **Ulzak** - permanent i Umnataks kropp (ingen återvändo)
-4. **Thrakka** - vaktar kniven i sin egen kropp (ringen nära men ej på honom)
+4. **Thrakka** - vaktar kniven i sin egen kropp (ringen nära men ej på henne)
 
 **Christofer (spelaren) bekräftade:**
 - Umnatak stannar i kniven

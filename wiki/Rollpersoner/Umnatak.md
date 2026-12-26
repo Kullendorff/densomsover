@@ -1,21 +1,21 @@
 ---
 typ: "rollperson"
 namn: "Umnatak"
-spelare: "Christofer"
+spelare: "SLP (tidigare Christofer)"
 ras: "Auser"
 status: "permanent förändrad"
-plats: "Meteoritjärnskniven (som Thrakka bär)"
+plats: "Skugglandet (i meteoritjärnskniven som Thrakka vaktar)"
 bild: "umnatak.png"
 tags: ["rollperson"]
 ---
 
-> **NUVARANDE STATUS (efter Bok 1-finalen, 2026-02-03):** **PERMANENT FÖRÄNDRING (Bok 1-finalen):** Umnataks själ är permanent fängslad i meteoritjärnskniven som nytt ankare för Urkhaths ring (ringen flyttades från Zentri till kniven). [[Ulzak]] besitter nu permanent Umnataks fysiska kropp — Christofer spelar båda: "kniv-Umnatak" och "Ulzak i kroppen".
+> **NUVARANDE STATUS (SL-beslut 2026-10-31):** **PERMANENT FÖRÄNDRING:** Umnataks själ är permanent fängslad i meteoritjärnskniven som nytt ankare för Urkhaths ring, och [[Ulzak]] besitter permanent Umnataks fysiska kropp. Båda är **kvar i [[Skugglandet]] som SLP** (sällsynta inhopp). Christofer spelar nu [[Xian-Li]] i Bok 2.
 > Källtexten nedan skrevs medan gruppen fortfarande var kvar i [[Skugglandet]] — bakgrund och
 > historik stämmer, men eventuella plats-/statusuppgifter i själva brödtexten kan vara
 > föråldrade jämfört med ovanstående.
 
 # UMNATAK
-*Spelarkaraktär - Spelas av Christofer*
+*SLP (tidigare spelarkaraktär, spelades av Christofer)*
 
 ## GRUNDINFO
 
@@ -24,7 +24,7 @@ tags: ["rollperson"]
 | **Ras** | Auser |
 | **Ålder** | Okänd (vuxen) |
 | **Bakgrund** | Förvisad från sin stam, numera spejare och nyväckt schaman |
-| **Status** | Aktiv - I [[Skugglandet]] |
+| **Status** | SLP - Själ i meteoritjärnskniven, kvar i [[Skugglandet]] |
 | **Roll i gruppen** | Spejare, schamanistisk vägledare |
 
 ## BAKGRUND - DEN TRAGISKA HISTORIEN

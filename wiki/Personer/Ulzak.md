@@ -4,7 +4,7 @@ namn: "Ulzak"
 ras: "Tirak"
 titel: "Shamansk gäst i Umnataks kropp"
 status: "levande"
-plats: "[[Grensfortet|Grensfortet (i Umnataks kropp)]]"
+plats: "[[Skugglandet|Skugglandet (i Umnataks kropp)]]"
 fraktion: "[[Tirakstammen]]"
 kapitel: "Kapitel 10"
 bild: "ulzak.png"
@@ -25,12 +25,12 @@ relationer:
 ## GRUNDINFO
 
 - **Ras:** Tirak
-- **Status:** Levande (PERMANENT i Umnataks kropp)
+- **Status:** Levande, SLP - kvar i [[Skugglandet]] (PERMANENT i Umnataks kropp)
 - **Första fas:** Fängslad i meteoritjärnskniv (generationer)
 - **Fas 10:** Befriad till Umnataks kropp när [[Umnatak]] offrade sig
 - **Nuvarande:** Permanent gäst i Umnataks kropp
 - **Roll:** Shamansk gäst, kontrollerare av Umnataks kropp
-- **Spelas av:** Christofer (som "Ulzak i kroppen")
+- **Spelas av:** SLP (sällsynta inhopp; Christofer spelar nu [[Xian-Li]] i Bok 2)
 
 ## BAKGRUND
 

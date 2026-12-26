@@ -25,7 +25,7 @@ tags: ["rollperson"]
 | **Ålder** | Okänd (mogen dvärg) |
 | **Bakgrund** | Son till Mäster Dryftare i Khazim Renk Ghor |
 | **Titel** | "Den resande" - författare |
-| **Status** | Aktiv - I [[Skugglandet]] |
+| **Status** | Aktiv - I [[Grensfortet]] (juli/augusti) |
 | **Roll i gruppen** | Intellektuell resurs, ekonomiskt stöd, diplomat |
 
 ## BAKGRUND

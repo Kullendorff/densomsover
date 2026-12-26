@@ -24,7 +24,7 @@ tags: ["rollperson"]
 | **Ras** | Cirefalier |
 | **Ålder** | Cirka 30 år |
 | **Bakgrund** | Legosoldat från norra Vambolien |
-| **Status** | Aktiv - I [[Skugglandet]] |
+| **Status** | Aktiv - I [[Grensfortet]] (juli/augusti) |
 | **Roll i gruppen** | Ledare, moralisk kompass |
 
 ## BAKGRUND

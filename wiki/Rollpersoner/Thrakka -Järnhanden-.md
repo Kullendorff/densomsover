@@ -1,21 +1,21 @@
 ---
 typ: "rollperson"
 namn: "Thrakka \"Järnhanden\""
-spelare: "Andreas"
+spelare: "SLP (tidigare Andreas)"
 ras: "Tirak"
-status: "aktiv"
-plats: "Grensfortet, Mundana"
+status: "slp"
+plats: "Skugglandet"
 bild: "thrakka.png"
 tags: ["rollperson"]
 ---
 
-> **NUVARANDE STATUS (efter Bok 1-finalen, 2026-02-03):** Tillbaka i Mundana. Vaktar nu meteoritjärnskniven som bär Umnataks fängslade själ — ankaret för Urkhaths ring.
+> **NUVARANDE STATUS (SL-beslut 2026-10-31):** Kvar i [[Skugglandet]] som SLP (sällsynta inhopp, tidigare spelad av Andreas). Vaktar meteoritjärnskniven med Umnataks fängslade själ och Urkhaths ring.
 > Källtexten nedan skrevs medan gruppen fortfarande var kvar i [[Skugglandet]] — bakgrund och
 > historik stämmer, men eventuella plats-/statusuppgifter i själva brödtexten kan vara
 > föråldrade jämfört med ovanstående.
 
 # THRAKKA "JÄRNHANDEN"
-*Spelarkaraktär - Spelas av Andreas*
+*SLP (tidigare spelarkaraktär, spelades av Andreas)*
 
 ## GRUNDINFO
 
@@ -25,7 +25,7 @@ tags: ["rollperson"]
 | **Ålder** | Okänd (vuxen) |
 | **Bakgrund** | Före detta gladiator från jargiska arenor |
 | **Religion** | Mahktahs förkämpe |
-| **Status** | Aktiv - I [[Skugglandet]] |
+| **Status** | SLP - Kvar i [[Skugglandet]] (vaktar kniven och ringen) |
 | **Roll i gruppen** | Krigare, beskyddare |
 
 ## BAKGRUND

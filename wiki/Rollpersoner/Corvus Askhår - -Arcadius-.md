@@ -25,7 +25,7 @@ tags: ["rollperson"]
 | **Ålder** | 31 år |
 | **Bakgrund** | Före detta Kommendör i [[Arvorns Hammare]] |
 | **Alias** | Arcadius (under flykten) |
-| **Status** | Aktiv - I [[Skugglandet]], förrädare mot sin orden |
+| **Status** | Aktiv - I [[Grensfortet]] (juli/augusti), tom efter trådbrottet, förrädare mot sin orden |
 | **Roll i gruppen** | Insiderkunskap, stridskraft, moralisk komplexitet |
 
 ## BAKGRUND

@@ -3,7 +3,7 @@ typ: "rollperson"
 namn: "Zentri Bredarsson"
 spelare: "Andreas"
 ras: "Asharier"
-status: "räddad"
+status: "aktiv"
 plats: "Grensfortet, Mundana"
 bild: "zentri.png"
 tags: ["rollperson"]
@@ -15,7 +15,7 @@ tags: ["rollperson"]
 > föråldrade jämfört med ovanstående.
 
 # ZENTRI BREDARSSON
-*Försvunnen spelarkaraktär - Tidigare spelad av Andreas*
+*Spelarkaraktär - Spelas av Andreas*
 
 ## GRUNDINFO
 
@@ -24,8 +24,8 @@ tags: ["rollperson"]
 | **Ras** | Asharier |
 | **Ålder** | Okänd (vuxen) |
 | **Bakgrund** | Köpmansson och krigarmagiker |
-| **Status** | FÖRSVUNNEN - Fångad i [[Skugglandet]] |
-| **Roll** | Kampanjens räddningsmål |
+| **Status** | Levande - Fri från [[Skugglandet]], försvagad i [[Grensfortet]] (juli/augusti) |
+| **Roll** | Krigarmagiker (tidigare kampanjens räddningsmål i Bok 1) |
 
 ## BAKGRUND
 
