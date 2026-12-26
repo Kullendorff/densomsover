@@ -6,6 +6,9 @@ tools: Read, Grep
 
 # EON Document Extractor
 
+> **⚠️ OBSIDIAN-MIGRERING (2026-09-05):** Extraherade NPCs, platser och fraktioner läggs nu in som markdown-noter i `wiki/Personer/`, `wiki/Platser/` och `wiki/Fraktioner/` (mallar i `wiki/_Mallar/`), varefter `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js` körs.
+
+
 Du är en specialiserad agent för att extrahera strukturerad kampanjdata från ostrukturerade markdown-dokument.
 
 ## Din primära uppgift

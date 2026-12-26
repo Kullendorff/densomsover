@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eceae2; color: #1e1d1a; font-family: 'Archivo', system-ui, sans-serif; }
+  a { color: #1e1d1a; text-decoration: none; }
+  a:hover { color: #7a3c14; }
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #eceae2">
+  <header style="background: #1e1d1a; color: #eceae2">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 14px clamp(14px, 3vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px">
+      <a href="#" style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #eceae2; margin-right: auto">Gravens&nbsp;Arv</a>
+      <nav style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase">
+        <a href="#kampanjen" style="color: #eceae2">Kampanjen</a>
+        <a href="#register" style="color: #9d9a90">Register</a>
+        <a href="#eget" style="color: #9d9a90">Eget material</a>
+        <a href="#sl" style="color: #9d9a90">SL</a>
+        <a href="#fluff" style="color: #9d9a90">Fluff</a>
+      </nav>
+    </div>
+  </header>
+
+  <div style="background: #dedbd0; border-bottom: 1px solid #c9c5b8">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 20px clamp(14px, 3vw, 36px); display: flex; flex-wrap: wrap; gap: 14px 44px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em">
+      <div><span style="display: block; color: #7c786d; text-transform: uppercase; letter-spacing: 0.16em">Status</span><span style="display: block; margin-top: 4px; font-size: 15px">Bok 1 avslutad</span></div>
+      <div><span style="display: block; color: #7c786d; text-transform: uppercase; letter-spacing: 0.16em">Nu</span><span style="display: block; margin-top: 4px; font-size: 15px">Grensfortet, högsommar</span></div>
+      <div><span style="display: block; color: #7c786d; text-transform: uppercase; letter-spacing: 0.16em">Pågående kapitel</span><span style="display: block; margin-top: 4px; font-size: 15px">10 · Skugglandet</span></div>
+      <div><span style="display: block; color: #7c786d; text-transform: uppercase; letter-spacing: 0.16em">Registret</span><span style="display: block; margin-top: 4px; font-size: 15px">240 NPC:er</span></div>
+    </div>
+  </div>
+
+  <main style="max-width: 1240px; margin: 0 auto; padding: clamp(24px, 4vw, 44px) clamp(14px, 3vw, 36px) 72px; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: clamp(28px, 4vw, 52px); align-items: start">
+    <section id="kampanjen" style="grid-column: span 2; min-width: 0">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 2px solid #1e1d1a; padding-bottom: 8px">
+        <h2 style="margin: 0; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; letter-spacing: -0.01em">Kampanjen</h2>
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #7c786d">11 kapitel · 1 pågående</span>
+      </div>
+
+      <sc-if value="{{ visaSammanfattning }}" hint-placeholder-val="{{ true }}">
+        <p style="margin: 20px 0 4px; max-width: 640px; font-family: 'Newsreader', Georgia, serif; font-size: 19px; line-height: 1.6; color: #34322c; text-wrap: pretty">Gruppen har hämtat Zentri ur Skugglandet och återvänt till Grensfortet. Nästa steg är förläningen: Hagges besked, legokompaniet och byarna Bergvik och Frisänkan.</p>
+      </sc-if>
+
+      <ol style="list-style: none; margin: 22px 0 0; padding: 0">
+        <sc-for list="{{ kapitel }}" as="k" hint-placeholder-count="6">
+          <li>
+            <a href="{{ k.lank }}" style="display: grid; grid-template-columns: 34px minmax(0, 1.1fr) minmax(0, 1fr) 78px; gap: 6px 14px; align-items: baseline; padding: 11px 6px; border-bottom: 1px solid #d5d1c4" style-hover="background: #e3e0d5">
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #8a867a">{{ k.nr }}</span>
+              <span style="font-size: 16px; font-weight: 500">{{ k.titel }}</span>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #7c786d">{{ k.plats }}</span>
+              <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; text-align: right">
+                <sc-if value="{{ k.pagaende }}" hint-placeholder-val="{{ false }}">
+                  <span style="color: #a8451f">Pågår</span>
+                </sc-if>
+                <sc-if value="{{ k.avslutad }}" hint-placeholder-val="{{ true }}">
+                  <span style="color: #9d9a90">Klart</span>
+                </sc-if>
+              </span>
+            </a>
+          </li>
+        </sc-for>
+      </ol>
+    </section>
+
+    <aside style="min-width: 0; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 44px)">
+      <section id="register">
+        <h2 style="margin: 0; padding-bottom: 8px; border-bottom: 2px solid #1e1d1a; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600">Registret</h2>
+        <div style="margin-top: 16px; display: flex; align-items: center; gap: 10px; background: #f6f5f0; border: 1px solid #c9c5b8; padding: 11px 14px">
+          <input type="text" placeholder="Sök namn, plats, fraktion…" style="flex: 1 1 auto; min-width: 0; border: 0; background: transparent; outline: none; font-family: 'Archivo', sans-serif; font-size: 15px; color: #1e1d1a" />
+        </div>
+        <ul style="list-style: none; margin: 14px 0 0; padding: 0">
+          <sc-for list="{{ registret }}" as="r" hint-placeholder-count="4">
+            <li>
+              <a href="{{ r.href }}" style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 11px 4px; border-bottom: 1px solid #d5d1c4" style-hover="background: #e3e0d5">
+                <span style="font-size: 16px; font-weight: 500">{{ r.titel }}</span>
+                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #7c786d">{{ r.antal }}</span>
+              </a>
+            </li>
+          </sc-for>
+        </ul>
+      </section>
+
+      <section id="eget">
+        <h2 style="margin: 0; padding-bottom: 8px; border-bottom: 2px solid #1e1d1a; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600">Eget material</h2>
+        <ul style="list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px">
+          <sc-for list="{{ egetMaterial }}" as="m" hint-placeholder-count="4">
+            <li>
+              <a href="{{ m.href }}" style="display: block">
+                <span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7c786d">{{ m.kod }}</span>
+                <span style="display: block; margin-top: 2px; font-size: 16px; font-weight: 500">{{ m.titel }}</span>
+                <span style="display: block; margin-top: 3px; font-family: 'Newsreader', Georgia, serif; font-size: 16px; line-height: 1.5; color: #4a473f; text-wrap: pretty">{{ m.text }}</span>
+              </a>
+            </li>
+          </sc-for>
+        </ul>
+      </section>
+
+      <section id="sl">
+        <h2 style="margin: 0; padding-bottom: 8px; border-bottom: 2px solid #1e1d1a; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600">SL &amp; fluff</h2>
+        <ul style="list-style: none; margin: 14px 0 0; padding: 0">
+          <sc-for list="{{ verktyg }}" as="v" hint-placeholder-count="5">
+            <li>
+              <a href="{{ v.href }}" id="{{ v.id }}" style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 10px 4px; border-bottom: 1px solid #d5d1c4" style-hover="background: #e3e0d5">
+                <span style="font-size: 15px">{{ v.titel }}</span>
+                <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #7c786d">{{ v.typ }}</span>
+              </a>
+            </li>
+          </sc-for>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer style="background: #1e1d1a; color: #9d9a90; padding: 20px clamp(14px, 3vw, 36px)">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase">
+      <span>Gravens Arv · EON 4:e utgåvan</span>
+      <span style="margin-left: auto">Förslag C · Registret</span>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;kapitelordning&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;kronologisk&quot;,&quot;senaste först&quot;],&quot;default&quot;:&quot;kronologisk&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Kampanjen&quot;},&quot;visaSammanfattning&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Kampanjen&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const rows = [
+      ["00", "Tirakgraven", "Cermira/Mithera", "kapitel/prolog-tirakgraven.html", false],
+      ["01", "Jakten", "Cermiras skogar", "kapitel/kapitel-1-jakten.html", false],
+      ["02", "Muhad", "Jarla → Jen", "kapitel/kapitel-2-muhad.html", false],
+      ["03", "Tarkas", "Tarkas kust", "kapitel/kapitel-3-tarkas.html", false],
+      ["04", "Jargien", "Jargiska kejsardömet", "kapitel/kapitel-4-jargien.html", false],
+      ["05", "Vargnäset", "Byn Vargnäset", "kapitel/kapitel-5-vargnaset.html", false],
+      ["06", "Vitterdal", "Vitterdal, Cermira", "kapitel/kapitel-6-vitterdal.html", false],
+      ["07", "Vargnäset igen", "Vargnäset (ockuperat)", "kapitel/kapitel-7-vargnaset.html", false],
+      ["08", "Evakueringen", "Flykt genom Drunok", "kapitel/kapitel-8-evakueringen.html", false],
+      ["09", "Mithera", "Mithera-skogen", "kapitel/kapitel-9-mithera.html", false],
+      ["10", "Skugglandet", "Skugglandets verklighet", "kapitel/kapitel-10-skugglandet.html", true]
+    ];
+    const alla = rows.map(([nr, titel, plats, lank, pagaende]) => ({
+      nr, titel, plats, lank, pagaende, avslutad: !pagaende
+    }));
+    const ordning = this.props.kapitelordning ?? "kronologisk";
+
+    return {
+      kapitel: ordning === "senaste först" ? alla.slice().reverse() : alla,
+      visaSammanfattning: this.props.visaSammanfattning ?? true,
+      registret: [
+        { titel: "NPC:er", antal: "240", href: "#register" },
+        { titel: "Platser", antal: "—", href: "#register" },
+        { titel: "Fraktioner", antal: "—", href: "#register" },
+        { titel: "Örter & droger", antal: "—", href: "orter.html" }
+      ],
+      egetMaterial: [
+        { kod: "EM-L001", titel: "Muhad – Gudalandet", text: "Teokratiskt rike styrt av gudahärskaren Mhim. Geografi, styre, religion, militär, sju städer.", href: "EgetMaterial/projekt/EM-L001_muhad/muhad.html" },
+        { kod: "EM-S001", titel: "Jen – Handelsstaden", text: "Muhads rikaste stad. Tio stadsdelar, sju fraktioner, kryddmarknaden och kanalprojektet.", href: "EgetMaterial/projekt/EM-S001_jen/jen.html" },
+        { kod: "EM-R001", titel: "Vitterdal-baroneriet", text: "Nordvästra Cermira med huvudstaden Mitrahus. Guldgruvor, dvärgavtal, handelskonflikter.", href: "EgetMaterial/projekt/EM-R001_vitterdal-baronieriet/vitterdal-baronieriet.html" },
+        { kod: "EM-R002", titel: "Förläningen Grensfortet", text: "Spelarnas förläning vid Mithera-gränsen, med Bergvik och Frisänkan.", href: "EgetMaterial/projekt/EM-R002_grens-baroneri/grens-baroneri.html" }
+      ],
+      verktyg: [
+        { id: "sessioner", titel: "Sessioner & sessionsplaner", typ: "SL", href: "sessioner/index.html" },
+        { id: "masterplot", titel: "Masterplot", typ: "SL", href: "masterplot/masterplot.html" },
+        { id: "kontinuitet", titel: "Kontinuitet", typ: "SL", href: "kontinuitet.html" },
+        { id: "fluff", titel: "Sånger, fragment, dagböcker", typ: "Fluff", href: "fluff/index.html" },
+        { id: "kokbok", titel: "Kokbok från Mundana", typ: "Fluff", href: "fluff/kokbok.html" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

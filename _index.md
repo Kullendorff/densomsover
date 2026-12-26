@@ -13,7 +13,8 @@
   - ✅ Umnatak PERMANENT i kniven (ankare för Urkhaths ring)
   - ✅ Ulzak PERMANENT i Umnataks kropp
   - ✅ VinterGlöd fri från eden (stannade i Skugglandet)
-  - ✅ Tillbaka i Mundana (Grensfortet, högsommar)
+  - ✅ Tillbaka i Mundana (Grensfortet, juli/augusti)
+  - ⚠️ **SL-beslut 2026-10-31:** Thrakka, Umnatak (kniven) och Ulzak (kroppen) är KVAR I SKUGGLANDET och vaktar ringen. Återkomst okänd, används som SLP-inhopp. Christofer spelar nu Xian-Li. Se `master/character_reference.md`.
   - ⚠️ Tidsförskjutning: Månader har gått sedan de lämnade
 - **Nästa session:** Bok 2 börjar (se `sessioner/_aktuell.md`)
 

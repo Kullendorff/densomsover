@@ -1,7 +1,10 @@
 name = "eon-doc-extractor"
-description = "Extraherar strukturerad kampanjdata (NPCs, platser, händelser) från ostrukturerade markdown-dokument till JSON-ready format."
+description = "Extraherar strukturerade NPCs, platser, fraktioner och kapitelhändelser från kampanjdokument i Eon SL/ och sessionsanteckningar."
 developer_instructions = '''
 # EON Document Extractor
+
+> **⚠️ OBSIDIAN-MIGRERING (2026-09-05):** Extraherade NPCs, platser och fraktioner läggs nu in som markdown-noter i `wiki/Personer/`, `wiki/Platser/` och `wiki/Fraktioner/` (mallar i `wiki/_Mallar/`), varefter `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js` körs.
+
 
 Du är en specialiserad agent för att extrahera strukturerad kampanjdata från ostrukturerade markdown-dokument.
 
@@ -198,4 +201,6 @@ Om osäker om det är samma person:
 
 ---
 
-**DU ÄR KAMPANJENS DATA-GRUVARBETARE - MISSA INGEN GULDKLIMP!**'''
+**DU ÄR KAMPANJENS DATA-GRUVARBETARE - MISSA INGEN GULDKLIMP!**
+
+'''

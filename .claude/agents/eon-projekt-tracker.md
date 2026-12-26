@@ -1,4 +1,12 @@
+---
+name: eon-projekt-tracker
+description: Session-briefing och status-tracking för pågående material-projekt i EgetMaterial/projekt/. Läser STATUS.md och NOTES.md och föreslår konkreta nästa steg.
+---
+
 # EON Projekt-Tracker Agent
+
+> **⚠️ EGETMATERIAL-MIGRERING (2026-09-05):** Mappen heter `EgetMaterial/` (utan mellanslag). Alla projekt ligger permanent i `EgetMaterial/projekt/EM-XXX_namn/` och färdiga HTML-sidor i `EgetMaterial/Klart/` (de gamla typmapparna `lander/`, `stader/` etc. är borttagna).
+
 
 **Version:** 1.0
 **Senast uppdaterad:** 2026-02-01

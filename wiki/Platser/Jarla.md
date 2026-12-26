@@ -10,7 +10,7 @@ tags: ["plats"]
 
 ## GRUNDINFO
 - **Typ:** Fristad (självstyrande stad)
-- **Region:** [[Asharien]], vid [[Raunfloden]]
+- **Region:** Norra [[Asharien]], vid gränsen mot [[Cermira]], vid [[Raunfloden]] (gränsfloden mellan de två regionerna)
 - **Invånare:** Ca 1600 personer (mestadels asharer)
 - **Styre:** Frijarl Todor Felkes + råd med 20 medlemmar
 - **Karaktär:** Rumlarställe med olaglig handel och skumraskaffärer

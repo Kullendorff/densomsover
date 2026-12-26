@@ -352,3 +352,11 @@ kärnsajten.
 **Om nästa session ska fortsätta med EgetMaterial eller bilder:** läs planfilens
 "Uppskjutet"-sektion först, fråga Johan vilket han vill prioritera (ingen av dem
 är brådskande eller beroende av den andra).
+
+---
+
+- **2026-11-01 14:15 — Antigravity-anpassning & synkning av `.agents/`, `.codex/`, `.claude/` och bygg-pipeline:**
+  - La till YAML-frontmatter (`name` + `description`) och uppdaterade struktur-notiser (`EgetMaterial/`, `wiki/` + 3-stegs bygg-pipeline) i samtliga EON-skills i `.agents/skills/` och `.claude/skills/`.
+  - Speglade alla 8 EON-agenter (`eon-chronicler`, `eon-data-guardian`, `eon-doc-extractor`, `eon-image-curator`, `eon-kapitel-writer`, `eon-material-validator`, `eon-midjourney-prompter`, `eon-projekt-tracker`) till `.agents/agents/*.md`, `.agents/skills/<namn>/SKILL.md` och `.codex/agents/*.toml` med uppdaterade Obsidian/EgetMaterial-instruktioner.
+  - Skapade `GEMINI.md` (<24 KB, kompletterar den trunkerade nedre halvan av `AGENTS.md`), `EgetMaterial/AGENTS.md`, `.agents/memory/learnings.md` och `.agents/skills/README.md`.
+  - Synkade kontinuitetsfakta (Jarla vid Raunfloden/gränsen mot Cermira, Talarra = Hagges äldre bror, Vargnäset 41 → 37 överlevande) i `AGENTS.md` och `GEMINI.md` samt körde hela 3-stegs bygg-pipelinen (`bygg-wiki-data.js`, `bygg-sidor.js`, `bygg-index.js`) så att `register/*.html` och `data/*.json` matchar `wiki/`.

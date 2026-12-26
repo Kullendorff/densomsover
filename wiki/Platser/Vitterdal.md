@@ -11,15 +11,15 @@ tags: ["plats"]
 ## GRUNDINFO
 - **Typ:** Dal/område i [[Cermira]]
 - **Betydelse:** Hem för Hagge av Vitterdal och Lady Soffia
-- **Relation:** Hagges son Talarra var döende, vilket ledde till uppdraget
+- **Relation:** Hagges äldre bror Talarra hade förvisat honom, vilket ledde till uppdraget
 
 ## HISTORIA
-Vitterdal är den plats varifrån Hagge av Vitterdal och hans familj kommer. När Hagges äldste son Talarra blev döende skickade Lady Soffia (Hagges mor) efter hjälp, vilket blev orsaken till att rollpersonerna fick uppdraget att hitta Hagge i [[Muhad]].
+Vitterdal är den plats varifrån Hagge av Vitterdal och hans familj kommer. Hagges äldre bror Talarra anklagade honom för förräderi på falska grunder och förvisade honom, vilket ledde till att Hagge hamnade i slaveri i [[Muhad]]. Lady Soffia (Hagges mor) skickade efter hjälp, vilket blev orsaken till att rollpersonerna fick uppdraget att hitta och befria Hagge.
 
 ## VIKTIGA PERSONER FRÅN VITTERDAL
 - **Hagge av Vitterdal:** Den nya jarlen
 - **[[Lady Soffia av Vitterdal]]:** Hagges mor
-- **[[Talarra av Vitterdal]]:** Hagges äldste son (var döende i Fas 3)
+- **[[Talarra av Vitterdal]]:** Hagges äldre bror (död före Hagges återkomst)
 
 ## KOPPLINGAR
 - **NPCs:** Hagge, Lady Soffia, Talarra

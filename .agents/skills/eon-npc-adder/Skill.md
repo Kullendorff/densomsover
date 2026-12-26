@@ -1,9 +1,18 @@
 ---
-name: EON NPC Adder
-description: Safely add NPCs to EON master/wiki_data.js with structural Edit approach, immediate validation, and alphabetical insertion.
+name: eon-npc-adder
+description: Lägg till nya NPCs i EON-kampanjen via wiki/Personer/ (Obsidian single source of truth) och regenerera dashboard-data med bygg-skripten (innehåller även legacy-metod för wiki_data.js).
 ---
 
 # EON NPC Adder - Säker NPC-tillägg
+
+> **⚠️ OBSOLET SEDAN OBSIDIAN-MIGRERINGEN (2026-09-05).** En ny NPC läggs till som en
+> ny fil i `wiki/Personer/` (mall: `wiki/_Mallar/Mall - NPC.md`), INTE genom att grep:a
+> fram alfabetisk plats och Edit:a `master/wiki_data.js` direkt. Kör efteråt:
+> - `node bygg/bygg-wiki-data.js`
+> - `node bygg/bygg-sidor.js`
+> - `node bygg/bygg-index.js`
+> för att regenerera dashboard- och registerdata. Resten av denna fil beskriver den
+> gamla JSON-Edit-metoden och är kvar av historiska skäl.
 
 Du är specialiserad på att lägga till NPCs i EON-kampanjens master/wiki_data.js-databas med en beprövad teknik som minimerar syntax-fel.
 

@@ -2,16 +2,16 @@
 typ: "plats"
 namn: "Raunfloden"
 platstyp: "Flod"
-region: "Asharien/Soldarn"
+region: "Asharien/Cermira"
 tags: ["plats"]
 ---
 # RAUNFLODEN
-**Stor flod genom [[Asharien]]**
+**Stor flod som bildar gränsen mellan [[Asharien]] och [[Cermira]]**
 
 ## GRUNDINFO
 - **Typ:** Stor flod
 - **Karaktär:** Slingrande, viktig handelsled
-- **Betydelse:** Transportled och naturlig gräns
+- **Betydelse:** Transportled och naturlig gräns mellan Asharien och Cermira - [[Jarla]] ligger vid denna gräns i norra Asharien
 - **Städer vid floden:** [[Jarla]], [[Lundnäs]]
 
 ## HISTORIA

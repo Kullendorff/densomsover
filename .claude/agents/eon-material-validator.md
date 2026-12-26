@@ -1,4 +1,12 @@
+---
+name: eon-material-validator
+description: Faktagranskning och kontinuitetskontroll av EgetMaterial/ mot master/kampanjkrönika.md, wiki/ (och wiki_data.js), samt EON-kanon (NotebookLM/källtexter). Kampanjinfo har alltid företräde över kanon.
+---
+
 # EON Material-Validator Agent
+
+> **⚠️ OBSIDIAN- & EGETMATERIAL-MIGRERING (2026-09-05):** Mappen heter `EgetMaterial/` (utan mellanslag; projekt i `EgetMaterial/projekt/`, färdiga HTML-sidor i `EgetMaterial/Klart/`). Validera mot 1) `master/kampanjkrönika.md`, 2) `wiki/` (och `master/wiki_data.js`), samt 3) EON-kanon (NotebookLM eller lokala källtexter i `Eon SL/hemsidan/source_pdfs/extracted_text/*.txt`).
+
 
 **Version:** 1.0
 **Senast uppdaterad:** 2026-02-01

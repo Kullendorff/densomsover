@@ -13,12 +13,12 @@ forsta_fas: 9
 relationer:
   - namn: "Gordon och gruppen"
     typ: "räddare"
-  - namn: "50 flyktingar"
+  - namn: "37 flyktingar"
     typ: "folk hon leder"
 ---
 # EIRA HOLM
 
-**Ledare för Vargnäsets 50 överlevande flyktingar**
+**Ledare för Vargnäsets 37 överlevande flyktingar**
 
 ## GRUNDINFO
 
@@ -37,7 +37,7 @@ Eira Holm var en av Vargnäsets bybor som såg både Zentris blodsmagiska attack
 **Flykt från [[Vargnäset]]:**
 - 50 bybor evakuerades
 - Eira koordinerade med Gordon
-- 41 överlevde resan till [[Grensfortet]]
+- 41 överlevde attacken, men bara 37 överlevde själva resan till [[Grensfortet]]
 
 ### Grensfortet
 - Etablerade flyktinggruppen
@@ -57,11 +57,11 @@ Eira Holm var en av Vargnäsets bybor som såg både Zentris blodsmagiska attack
 - **Lady Soffia:** Skickade stöd
 
 ### Flyktingar
-- **41 överlevande:** Hennes ansvar
+- **37 överlevande:** Hennes ansvar
 
 ## NUVARANDE SITUATION
 
-Eira leder de 41 överlevande i [[Grensfortet]] medan gruppen är i [[Skugglandet]]. De är ensamma och utsatta.
+Eira leder de 37 överlevande i [[Grensfortet]] medan gruppen är i [[Skugglandet]]. De är ensamma och utsatta.
 
 ## SL-ANTECKNINGAR
 

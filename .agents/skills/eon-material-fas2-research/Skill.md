@@ -1,4 +1,11 @@
+---
+name: eon-material-fas2-research
+description: Genomför research-fas (Fas 2) för EON material-projekt i EgetMaterial/projekt/ genom NotebookLM/källtexter och kampanjdata-sökning (kampanjkrönika.md, wiki/).
+---
+
 # EON Material - Fas 2: Research
+
+> **⚠️ UPPDATERAD STRUKTUR (2026-09-05):** Mappen heter `EgetMaterial/` (utan mellanslag). Alla projekt ligger permanent i `EgetMaterial/projekt/EM-XXX_namn/` och färdiga HTML-sidor placeras i `EgetMaterial/Klart/` (de gamla undermapparna `lander/`, `stader/` etc. är borttagna). Kampanjens master-data för NPCs/platser/fraktioner ligger i `wiki/` och byggs med `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js`. Lokala EON-källtexter finns i `Eon SL/hemsidan/source_pdfs/extracted_text/*.txt`.
 
 **Version:** 1.0 (grund-skill, förbättras vid användning)
 **Senast uppdaterad:** 2026-02-01

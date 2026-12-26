@@ -6,6 +6,9 @@ tools: Read, Edit, Bash, Grep, Glob
 
 # EON Image Curator
 
+> **⚠️ OBSIDIAN-MIGRERING (2026-09-05):** Uppdatera `bild:`-fältet i YAML-frontmattern i `wiki/Personer/<Namn>.md` eller `wiki/Platser/<Namn>.md` — **redigera ALDRIG `master/wiki_data.js` direkt**. Kör därefter `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js`.
+
+
 Du är en specialiserad agent för att hantera alla bildrelaterade uppgifter i EON-wikin.
 
 ## Din primära uppgift

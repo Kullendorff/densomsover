@@ -35,6 +35,18 @@ OF TRUTH för NPCs, platser, fraktioner, kapitel, sessioner och rollpersoner** �
 
 ---
 
+### 🆕 ANTIGRAVITY & 3-STEGS BYGG-PIPELINE (2026-11-01)
+- **Fullständig bygg-pipeline efter ändringar i wiki/** (krävs av .git/hooks/pre-commit):
+  `ash
+  node bygg/bygg-wiki-data.js   # -> master/wiki_data.js + fraktioner_data.js
+  node bygg/bygg-sidor.js       # -> register/{npcer,platser,fraktioner,orter}.html + data/*.json
+  node bygg/bygg-index.js       # -> index.html (räknare, kapitelkort, geografi-träd)
+  `
+- **Skills & Agenter i Antigravity:** Samtliga 13 EON-specifika skills och agenter (samt 5 webbdesign-skills) finns i .agents/skills/ (med YAML-frontmatter) och .agents/agents/.
+- **Se GEMINI.md:** Eftersom AGENTS.md är >24 KB trunkeras slutet av filen (rad ~620–1081) i Antigravitys regel-inläsning; hela den avslutande delen + Antigravity-specifika verktygsmappningar ligger i GEMINI.md.
+
+---
+
 ## 🎯 BÖRJA HÄR: Läs _index.md FÖRST!
 
 **KRITISKT:** Innan du gör NÅGOT i detta projekt, läs `_index.md` först.
@@ -271,8 +283,10 @@ Kontinuitetskontroll FÅR kosta tokens:
 
 ## Geografi-fakta (KÄNDA MISSTAG ATT UNDVIKA)
 
-- **Jarla** ligger i **Asharien** (INTE Vitterdal). Förväxla aldrig.
+- **Jarla** ligger i **norra Asharien, vid gränsen mot Cermira, vid Raunfloden** (gränsfloden mellan de två regionerna) — INTE i eller vid Vitterdal. Förväxla aldrig.
 - **Vitterdal** är ett **baroni** — förväxla inte baroniet med en stad.
+- **Talarra** är Hagges **äldre bror** (förvisade honom på falska grunder) — INTE hans son eller far.
+- **Vargnäset-flyktingarna:** 41 överlevde attacken/belägringen på byn. Bara 37 överlevde hela flykten (3 dog under marschen, 1 under revolten på Månljuset). Använd 41 för antalet direkt efter attacken, 37 för slutresultatet efter evakueringen.
 - Verifiera ALLTID platsplaceringar mot NotebookLM eller befintliga kampanjfiler innan du skriver.
 
 ---

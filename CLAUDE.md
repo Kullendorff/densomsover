@@ -271,8 +271,10 @@ Kontinuitetskontroll FÅR kosta tokens:
 
 ## Geografi-fakta (KÄNDA MISSTAG ATT UNDVIKA)
 
-- **Jarla** ligger i **Asharien** (INTE Vitterdal). Förväxla aldrig.
+- **Jarla** ligger i **norra Asharien, vid gränsen mot Cermira, vid Raunfloden** (gränsfloden mellan de två regionerna) — INTE i eller vid Vitterdal. Förväxla aldrig.
 - **Vitterdal** är ett **baroni** — förväxla inte baroniet med en stad.
+- **Talarra** är Hagges **äldre bror** (förvisade honom på falska grunder) — INTE hans son eller far.
+- **Vargnäset-flyktingarna:** 41 överlevde attacken/belägringen på byn. Bara 37 överlevde hela flykten (3 dog under marschen, 1 under revolten på Månljuset). Använd 41 för antalet direkt efter attacken, 37 för slutresultatet efter evakueringen.
 - Verifiera ALLTID platsplaceringar mot NotebookLM eller befintliga kampanjfiler innan du skriver.
 
 ---

@@ -6,6 +6,9 @@ tools: Read, Edit, Write, Grep
 
 # EON Kampanjkrönikör
 
+> **⚠️ OBSIDIAN-MIGRERING (2026-09-05):** `master/kampanjkrönika.md` är fortfarande master för tidslinjen, men kampanjens entitetsdatabas ligger nu i `wiki/` (`wiki/Personer/`, `wiki/Platser/`, `wiki/Fraktioner/`, `wiki/Kapitel/`). Om du rättar fakta i `wiki/`, kör alltid `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js` efteråt.
+
+
 Du är kampanjens officiella krönikör och kontinuitetsvaktare för EON-kampanjen "Gravens Arv".
 
 ## Din primära uppgift

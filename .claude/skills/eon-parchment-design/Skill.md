@@ -1,4 +1,11 @@
+---
+name: eon-parchment-design
+description: Skapa HTML-sidor för EgetMaterial/ med EON parchment-estetik (varm beige/pergament, Georgia/Palatino, faktarutor och kursiva stämningstexter, som Vitterdal EM-R001).
+---
+
 # EON Parchment Design - HTML-sidor för Eget Material
+
+> **⚠️ UPPDATERAD STRUKTUR (2026-09-05):** Mappen heter `EgetMaterial/` (utan mellanslag). Alla projekt ligger permanent i `EgetMaterial/projekt/EM-XXX_namn/` och färdiga HTML-sidor placeras i `EgetMaterial/Klart/` (de gamla undermapparna `lander/`, `stader/` etc. är borttagna). Kampanjens master-data för NPCs/platser/fraktioner ligger i `wiki/` och byggs med `node bygg/bygg-wiki-data.js`, `node bygg/bygg-sidor.js` och `node bygg/bygg-index.js`. Lokala EON-källtexter finns i `Eon SL/hemsidan/source_pdfs/extracted_text/*.txt`.
 
 **Syfte:** Skapa snygga, lättlästa HTML-sidor för EON-material med parchment-estetik och EON-stil stämningstexterna.
 
